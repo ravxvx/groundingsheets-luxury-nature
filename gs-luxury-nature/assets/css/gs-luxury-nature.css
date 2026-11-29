@@ -1,0 +1,29 @@
+/* GroundingSheets Luxury Nature — soft botanical palette */
+.gsln-home{--ink:#202a23;--forest:#244638;--sage:#e6ece2;--leaf:#789176;--earth:#d8cbb6;--cream:#f8f7f1;color:var(--ink);font-family:inherit}
+.gsln-home *{box-sizing:border-box}
+.gsln-hero{max-width:1320px;margin:0 auto;padding:clamp(42px,6vw,84px) 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.gsln-hero__copy{max-width:590px}.gsln-eyebrow{font-size:12px;letter-spacing:.16em;font-weight:700;color:#47745a;margin:0 0 20px}
+.gsln-hero h1{font-family:Georgia,serif;font-size:clamp(46px,5vw,70px);line-height:1.02;letter-spacing:-.035em;color:#202a23;margin:0 0 22px}
+.gsln-hero__intro{font-size:18px;line-height:1.7;max-width:560px;color:#46534a;margin:0 0 28px}
+.gsln-actions{display:flex;gap:14px;flex-wrap:wrap}.gsln-button{display:inline-flex;align-items:center;justify-content:center;padding:16px 25px;border-radius:40px;text-decoration:none;font-weight:700;transition:transform .2s,background .2s}.gsln-button:hover{transform:translateY(-2px)}
+.gsln-button--primary{background:var(--forest);color:#fff}.gsln-button--secondary{border:1px solid #65796a;color:var(--forest);background:transparent}
+.gsln-trust{display:flex;gap:12px 22px;flex-wrap:wrap;padding:0;margin:26px 0 0;list-style:none;color:#526155;font-size:13px}.gsln-trust li:before{content:"✓";color:#6e8b6d;font-weight:800;margin-right:7px}
+.gsln-hero__visual{height:490px;min-height:400px;position:relative;overflow:hidden;border-radius:34px;background:linear-gradient(180deg,#e5ebdf 0%,#d6e0d0 100%)}
+.gsln-sun{position:absolute;right:13%;top:9%;width:116px;height:116px;border-radius:50%;background:#f1e4bc}
+.gsln-hill{position:absolute;bottom:-15%;width:125%;height:42%;border-radius:50%}.gsln-hill--back{left:-35%;background:#bdcdb8;transform:rotate(-8deg)}.gsln-hill--front{right:-32%;bottom:-22%;background:#a9bea5;transform:rotate(8deg)}
+.gsln-room{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:0 8% 16%}
+.gsln-bed{position:relative;width:80%;height:100px;background:#b8c1bb;border-radius:18px 18px 12px 12px;box-shadow:0 18px 22px #52614a22}
+.gsln-bed__head{position:absolute;left:-5%;bottom:0;width:9%;height:185px;border-radius:10px 10px 0 0;background:#8b6d52}
+.gsln-bed__mattress{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#b7c0bb 0 18px,#d9dfda 19px 20px);border-radius:16px}
+.gsln-bed__duvet{position:absolute;right:-1%;top:-35px;width:42%;height:70px;border-radius:50% 50% 0 0;background:#f0eee6}
+.gsln-bed__pillow{position:absolute;left:9%;top:-38px;width:24%;height:45px;background:#fff;border-radius:20px}
+.gsln-bed__leg{position:absolute;bottom:-25px;width:14px;height:25px;background:#705540}.gsln-bed__leg--left{left:8%}.gsln-bed__leg--right{right:8%}
+.gsln-plant{position:absolute;left:7%;bottom:13%;width:60px;height:105px}.gsln-plant:after{content:"";position:absolute;bottom:0;left:12px;width:38px;height:48px;border-radius:5px 5px 12px 12px;background:#b56b50}
+.gsln-plant i{position:absolute;bottom:42px;left:27px;width:25px;height:60px;background:#477b58;border-radius:100% 0 100% 0;transform-origin:bottom}.gsln-plant i:nth-child(1){transform:rotate(-38deg);left:12px}.gsln-plant i:nth-child(2){transform:rotate(8deg)}.gsln-plant i:nth-child(3){transform:rotate(42deg);left:30px}
+.gsln-visual-caption{position:absolute;left:26px;bottom:22px;color:#36533f;font-size:13px;font-weight:600;letter-spacing:.03em}
+.gsln-benefits{max-width:1270px;margin:0 auto;padding:15px 24px 65px;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.gsln-benefits article{padding:27px 28px;background:#f7f7f1;border-radius:18px}.gsln-benefit-icon{font:700 12px Arial;color:#729073;letter-spacing:.1em}.gsln-benefits h2{font:600 20px Georgia,serif;margin:14px 0 8px}.gsln-benefits p{font-size:14px;line-height:1.6;color:#657066;margin:0}
+.gsln-products{max-width:1270px;margin:0 auto;padding:36px 24px 80px}.gsln-section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.gsln-section-heading h2{font:clamp(30px,3vw,42px) Georgia,serif;margin:0;color:#202a23}.gsln-section-heading a{color:#355e45;font-weight:700;text-decoration:none}
+.gsln-products ul.products{margin-top:10px}
+@media(max-width:800px){.gsln-hero{grid-template-columns:1fr;padding-top:36px}.gsln-hero__visual{height:380px;min-height:330px}.gsln-benefits{grid-template-columns:1fr;gap:13px}.gsln-section-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.gsln-hero{padding-inline:18px}.gsln-hero__visual{height:310px;min-height:300px;border-radius:22px}.gsln-actions{flex-direction:column;align-items:stretch}.gsln-button{width:100%}.gsln-products{padding-inline:18px}}
